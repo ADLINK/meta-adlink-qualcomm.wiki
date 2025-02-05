@@ -1,0 +1,1 @@
+<a href="https://www.adlinktech.com/en/Computer_on_Modules.aspx" target="_blank">ADLINK - computer on Module </a>
