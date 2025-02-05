@@ -37,11 +37,11 @@ $ git config --list
 
 ## 2. Fetch the source from the git location as below
 
-2.1 Create a working directory. we're creating "rb5-yocto-bsp".
+2.1 Create a working directory. we're creating "rb5n-yocto-bsp".
 
 ```sh
-$ mkdir rb5-yocto-bsp 
-$ cd rb5-yocto-bsp
+$ mkdir rb5n-yocto-bsp 
+$ cd rb5n-yocto-bsp
 ```
 
 2.2 Download the required meta-layers.
@@ -49,12 +49,12 @@ $ cd rb5-yocto-bsp
 > It's recommended to use the latest branch and manifest file to build the Yocto image. [Here](https://github.com/ADLINK/adlink-manifest/tree/lec-rb5-yocto-kirkstone) you can find the available branches and manifest files.
 
 
-scarthgap branch
+kirkstone branch
 
 ```sh
-$ repo init -u https://github.com/ADLINK/adlink-manifest -b lec-rb5-yocto-kirkstone -m lec-rb5-yocto-kirkstone.xml
+$ repo init -u https://github.com/ADLINK/adlink-manifest -b lec-rb5-yocto-kirkstone -m lec-rb5n-yocto-kirkstone.xml
 $ repo sync
-$ MACHINE=lec-rb5 DISTRO=rpb-wayland source meta-adlink-qualcomm/conf/adlink-conf/adlink-rb5n-setup-release.sh -b <build_dir>
+$ MACHINE=lec-rb5n DISTRO=rpb-wayland source meta-adlink-qualcomm/conf/adlink-conf/adlink-rb5n-setup-release.sh -b <build_dir>
 ```
 
 
