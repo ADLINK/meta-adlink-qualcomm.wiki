@@ -1,4 +1,3 @@
-Below steps are applicable for LEC-RB5/RB5N Modules
 ## 1. Set up a build host environment
 
 1.1 Recommended Hardware for the host
