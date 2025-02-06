@@ -66,4 +66,9 @@ $ bitbake rpb-weston-image
 
 > **Note:** Sometimes the build may fail due to the traffic/server try again after sometime
 
-
+## 3. Limitations <br/>
+Following interfaces will not be supported in this BSP. <br/>
+- Camera
+- Dsi panel
+- Spi
+- Audio (hdmi/codec)
