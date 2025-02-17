@@ -1,3 +1,5 @@
+> **Note:** The below instruction is only to build the HLOS image.
+
 ## 1. Set up a build host environment
 
 1.1 Recommended Hardware for the host
