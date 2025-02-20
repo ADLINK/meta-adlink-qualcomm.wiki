@@ -1,4 +1,4 @@
-> **Note:** The below instruction is only to build the HLOS image.
+> **Note:** The below instruction is only to build the HLOS image (Kernel and Filesystem alone)
 
 ## 1. Set up a build host environment
 
