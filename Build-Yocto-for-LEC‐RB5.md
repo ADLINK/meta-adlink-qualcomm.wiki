@@ -53,7 +53,7 @@ $ cd rb5-yocto-bsp
 kirkstone branch
 
 ```sh
-$ repo init -u https://github.com/ADLINK/adlink-manifest -b lec-rb5-yocto-kirkstone -m lec-rb5n-yocto-kirkstone.xml
+$ repo init -u https://github.com/ADLINK/adlink-manifest -b lec-rb5-yocto-kirkstone -m lec-rb5-yocto-kirkstone.xml
 $ repo sync
 $ MACHINE=lec-rb5 DISTRO=rpb-wayland source meta-adlink-qualcomm/conf/adlink-conf/adlink-rb5-setup-release.sh
 ```
