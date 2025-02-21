@@ -10,7 +10,7 @@
 - Ubuntu 20.04 LTS 64-bit version for Yocto Project Build
 - High-speed network connectivity
 
-1.2 Essential host Packages are required to be installed on your host 
+1.2 Installing Dependency Packages
 
 ```sh
 $ sudo apt-get install gawk wget git-core diffstat unzip texinfo gcc-multilib build-essential chrpath socat cpio python3 python3-pip python3-pexpect xz-utils debianutils iputils-ping python3-git python3-jinja2 libegl1-mesa libsdl1.2-dev pylint xterm zstd liblz4-tool curl git python-is-python3
@@ -18,7 +18,7 @@ $ sudo apt-get install gawk wget git-core diffstat unzip texinfo gcc-multilib bu
 
 > **Note:** Don't use the root account to build Yocto. it might cause unpredictable errors.
 
- 1.3 **"Google repo"** packages is required to be installed on your host 
+ 1.3 **"Google repo"** packages is required to be installed on your host
 
 ```sh
 $ mkdir ~/bin (this step may not be needed if the bin folder already exists)
@@ -38,14 +38,14 @@ $ git config --list
 
 ## 2. Fetch the source from the git as below
 
-2.1 Create a working directory "rb5n-yocto-bsp"..
+2.1 Create a working directory "rb5n-yocto-bsp"
 
 ```sh
 $ mkdir rb5n-yocto-bsp 
 $ cd rb5n-yocto-bsp
 ```
 
-2.2 Download the required meta-layers.
+2.2 Download the required meta-layers
 
 > It's recommended to use the latest branch and manifest file to build the Yocto image. [Here](https://github.com/ADLINK/adlink-manifest/tree/lec-rb5-yocto-kirkstone) you can find the available branches and manifest files.
 
