@@ -1,4 +1,4 @@
-> **Note:** The below instruction is only to build the HLOS image (Kernel and Filesystem alone)
+> **Note:** The below instruction is only to build the HLOS image (Kernel and Filesystem alone). It will not build/generate the EDKII `abl.elf` file.
 
 ## 1. Set up a build host environment
 
