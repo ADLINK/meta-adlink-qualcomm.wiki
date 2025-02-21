@@ -1,5 +1,8 @@
 ## Non-HLOS and HLOS Image Files 
 
+**Note**: 
+abl.elf(It will not be generated in the Yocto build, need to take out from the pre-built HLOS image)
+
 <span><span class="ui-provider ed bkj bkk bkl bkm bkn bko bkp bkq bkr bks bkt bku bkv bkw bkx bky bkz bla blb blc bld ble blf blg blh bli blj blk bll blm bln blo blp blq" dir="ltr">
 LEC-RB5/LEC-RB5N |  
 -- | --
