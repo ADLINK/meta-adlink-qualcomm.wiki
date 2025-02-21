@@ -28,7 +28,7 @@ $ export PATH=${PATH}:~/bin
 $ export LC_ALL="en_US.UTF-8" 
 ```
 
-1.4 Before start to build the source, please make sure that git is set up properly with the commands below
+1.4 Please make sure that git is set up properly with the commands below
 
 ```sh
 $ git config --global user.name "Your Name"
@@ -36,9 +36,9 @@ $ git config --global user.email "Your Email"
 $ git config --list
 ```
 
-## 2. Fetch the source from the git location as below
+## 2. Fetch the source from the git as below
 
-2.1 Create a working directory. we're creating "rb5n-yocto-bsp".
+2.1 Create a working directory "rb5n-yocto-bsp"..
 
 ```sh
 $ mkdir rb5n-yocto-bsp 
