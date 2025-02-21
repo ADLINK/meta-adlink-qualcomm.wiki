@@ -38,7 +38,7 @@ $ git config --list
 
 ## 2. Fetch the source
 
-2.1 Create a working directory "rb5n-yocto-bsp"
+2.1 Create a working directory "rb5-yocto-bsp"
 
 ```sh
 $ mkdir rb5-yocto-bsp 
