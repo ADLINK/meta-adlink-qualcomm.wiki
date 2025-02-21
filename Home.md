@@ -10,5 +10,5 @@ Here you can see the following guidelines for Yocto build and deploying the buil
 2. [Build Yocto for LEC-RB5](https://github.com/ADLINK/meta-adlink-qualcomm/wiki/Build-Yocto-for-LEC%E2%80%90RB5)<br/>
 2.1 [Flashing Yocto on UFS](https://www.ipi.wiki/pages/rb5-docs?page=LECRB5NUbuntuFlashProcedure.html#LECRB5NUbuntuFlashProcedure.html)
 
-3. [What's Difference Between Non-HLOS and HLOS in Yocto?](https://github.com/ADLINK/meta-adlink-qualcomm/wiki/Non%E2%80%90HLOS---HLOS-Image)
+3. [What's Difference Between Non-HLOS and HLOS in Yocto?](https://github.com/ADLINK/meta-adlink-qualcomm/wiki/What's-Difference-Between-Non%E2%80%90HLOS-and-HLOS-in-Yocto%3F)
 
