@@ -28,7 +28,7 @@ $ export PATH=${PATH}:~/bin
 $ export LC_ALL="en_US.UTF-8" 
 ```
 
-1.4 Please make sure that git is set up properly with the commands below
+1.4 Setup GIT
 
 ```sh
 $ git config --global user.name "Your Name"
@@ -36,7 +36,7 @@ $ git config --global user.email "Your Email"
 $ git config --list
 ```
 
-## 2. Fetch the source from the git as below
+## 2. Fetch the source 
 
 2.1 Create a working directory "rb5n-yocto-bsp"
 
@@ -68,7 +68,7 @@ $ bitbake rpb-weston-image
 > **Note:** Sometimes the build may fail due to the traffic/server try again after sometime
 
 ## 3. Limitations <br/>
-Following interfaces will not be supported in this BSP. <br/>
+The following interfaces will not be supported in this BSP. <br/>
 - Camera
 - DSI panel
 - SPI
