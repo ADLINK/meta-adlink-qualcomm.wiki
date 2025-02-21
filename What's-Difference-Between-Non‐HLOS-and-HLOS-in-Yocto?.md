@@ -7,9 +7,9 @@ abl.elf will not be generated in the Yocto build, need to take out from the pre-
 LEC-RB5/LEC-RB5N |  
 -- | --
 **NON-HLOS** | **HLOS**  
-aop.mbn |   abl.elf 
-apdp.mbn |  boot-lec-rb5.img
-BTFM.bin |  rpb-weston-image-lec-rb5.ext4.gz
+aop.mbn  |  abl.elf 
+apdp.mbn |  boot-lec-rb5.img
+BTFM.bin |  rpb-weston-image-lec-rb5.ext4.gz
 cmnlib64.mbn |  
 cmnlib.mbn |  
 devcfg.mbn |  
