@@ -72,4 +72,4 @@ The following interfaces will not be supported in this BSP. <br/>
 - Camera
 - DSI panel
 - SPI
-- Audio (hdmi/codec)
+- Audio (HDMI/CODEC)
