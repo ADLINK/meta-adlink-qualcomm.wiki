@@ -71,5 +71,5 @@ $ bitbake rpb-weston-image
 The following interfaces will not be supported in this BSP. <br/>
 - Camera
 - DSI panel
-- SPI
+- SPI0
 - Audio (HDMI/CODEC)
