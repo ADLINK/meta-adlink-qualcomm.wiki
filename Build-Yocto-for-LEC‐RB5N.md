@@ -57,8 +57,13 @@ $ repo init -u https://github.com/ADLINK/adlink-manifest -b lec-rb5-yocto-kirkst
 $ repo sync
 $ MACHINE=lec-rb5n DISTRO=rpb-wayland source meta-adlink-qualcomm/conf/adlink-conf/adlink-rb5n-setup-release.sh
 ```
+scarthgap branch
 
-
+```sh
+$ repo init -u https://github.com/ADLINK/adlink-manifest -b lec-rb5-yocto-scarthgap -m lec-rb5n-yocto-scarthgap.xml
+$ repo sync
+$ MACHINE=lec-rb5n DISTRO=rpb-wayland source meta-adlink-qualcomm/conf/adlink-conf/adlink-rb5n-setup-release.sh
+```
 2.3 Build the image
 
 ```sh
@@ -72,4 +77,4 @@ The following interfaces will not be supported in this BSP. <br/>
 - Camera
 - DSI panel
 - SPI0
-- Audio (HDMI/CODEC)
+- Audio (CODEC)
